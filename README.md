@@ -146,5 +146,3 @@ RorcikStructuresMod/
 
 - Rorcik
 - [StefanParmezan](https://github.com/StefanParmezan)
-
-Вопросы и предложения — Telegram: [@StefanParmezan](https://t.me/StefanParmezan).
